@@ -1,18 +1,6 @@
 {
- "updated": "2026-11-29T18:33:51+00:00",
+ "updated": "2026-11-30T23:10:03+00:00",
  "events": [
-  {
-   "name": "MUNDIAL - JUVENIL / ADULTO / MASTER - CBJJE",
-   "first_day": "2026-11-26",
-   "last_day": "2026-11-29",
-   "city": "São Paulo",
-   "state": "SP",
-   "org": "CBJJE",
-   "cbjje": true,
-   "open": false,
-   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/DD0maXRyQgcf28CBRt2iBVDUgAE/ykunUQ../1784301526229-image+15943.webp",
-   "url": "https://www.meucombate.com.br/cbjje/evento/95/informacoes/"
-  },
   {
    "name": "MUNDIAL - KIDS - CBJJE",
    "first_day": "2026-12-04",
