@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:20:11+00:00",
+ "updated": "2026-12-04T18:46:38+00:00",
  "events": [
   {
    "name": "MUNDIAL - KIDS - CBJJE",
@@ -81,7 +81,7 @@
    "state": "",
    "org": "FJJD-RIO",
    "cbjje": false,
-   "open": true,
+   "open": false,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/AXIvN1hzVoMdyjSV8jz30MTydqw/54L9ag../MARICA+SUMMER+SITE+INSCRI%C3%87%C3%83O+1208+X+690.jpg.jpeg",
    "url": "https://www.meucombate.com.br/fjjd-rio/evento/489/informacoes/"
   },
