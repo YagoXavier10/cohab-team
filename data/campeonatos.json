@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:46:38+00:00",
+ "updated": "2026-12-05T18:39:42+00:00",
  "events": [
   {
    "name": "MUNDIAL - KIDS - CBJJE",
@@ -14,18 +14,6 @@
    "url": "https://www.meucombate.com.br/cbjje/evento/96/informacoes/"
   },
   {
-   "name": "1º Desafio Conde Koma Jiu Jitsu Marajó",
-   "first_day": "2026-12-06",
-   "last_day": "2026-12-06",
-   "city": "Breves",
-   "state": "PA",
-   "org": "ACBJJ",
-   "cbjje": false,
-   "open": true,
-   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/XxqEvPSGb0UnS7-tjXRgDixn8x4/eB9rIQ../Cartaz+Desafio+Conde+Koma+de+Jiu-Jitsu.png",
-   "url": "https://www.meucombate.com.br/acbjj/evento/484/informacoes/"
-  },
-  {
    "name": "Nordeste Brasileiro CBJJE 2026",
    "first_day": "2026-12-06",
    "last_day": "2026-12-06",
@@ -36,6 +24,18 @@
    "open": false,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/l6sAjlnNAfEf-teWl4zfbU6Se8A/_gVDWg../WhatsApp+Image+2026-09-01+at+15.59.00.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/466/informacoes/"
+  },
+  {
+   "name": "1º Desafio Conde Koma Jiu Jitsu Marajó",
+   "first_day": "2026-12-06",
+   "last_day": "2026-12-06",
+   "city": "Breves",
+   "state": "PA",
+   "org": "ACBJJ",
+   "cbjje": false,
+   "open": false,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/XxqEvPSGb0UnS7-tjXRgDixn8x4/eB9rIQ../Cartaz+Desafio+Conde+Koma+de+Jiu-Jitsu.png",
+   "url": "https://www.meucombate.com.br/acbjj/evento/484/informacoes/"
   },
   {
    "name": "Bjj Guaruja Cbjje 2026",
@@ -144,30 +144,6 @@
    "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/q89nzvK4ED1fOsqNroNJya4iEqs/wzcLyA../PAN+01.jpeg",
    "url": "https://www.meucombate.com.br/fpecam/evento/480/informacoes/"
-  },
-  {
-   "name": "Evento Notis",
-   "first_day": "2027-11-10",
-   "last_day": "2027-11-10",
-   "city": "Belo Horizonte",
-   "state": "MG",
-   "org": "DERMAGEN",
-   "cbjje": false,
-   "open": true,
-   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/YoTHLnFDyoo1KhgslahgcllzQow/d12vkg../1768246520978-7.jpg",
-   "url": "https://www.meucombate.com.br/dermagen/evento/478/informacoes/"
-  },
-  {
-   "name": "Evento Não Filiado 12/01",
-   "first_day": "2027-11-10",
-   "last_day": "2027-11-10",
-   "city": "Belo Horizonte",
-   "state": "MG",
-   "org": "DERMAGEN",
-   "cbjje": false,
-   "open": true,
-   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/lU7dp6vAVmfm_OuFbchovUUFQgA/10u0rg../1768246343517-2.png",
-   "url": "https://www.meucombate.com.br/dermagen/evento/53/informacoes/"
   }
  ]
 }
