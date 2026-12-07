@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-06T18:34:40Z",
+ "updated": "2026-12-07T23:38:38Z",
  "videos": [
+  {
+   "id": "oEKziWLut9w",
+   "title": "Marlon Tajik Shows The Side Control Escape That Ends In A Heel Hook",
+   "channel": "Bernardo Faria",
+   "lang": "en",
+   "published": "2026-12-07T20:00:04+00:00",
+   "topic": "Finalizações"
+  },
+  {
+   "id": "nRB1eABB-hs",
+   "title": "Jon Thomas: How a Blue Belt Built Tap Cancer Out | The Bernardo Faria Podcast",
+   "channel": "Bernardo Faria",
+   "lang": "en",
+   "published": "2026-12-06T20:00:36+00:00",
+   "topic": "Dicas e treino"
+  },
   {
    "id": "qvP89xCq0Hg",
    "title": "Victor Hugo Shows The Hugo Lock",
@@ -74,28 +90,12 @@
    "topic": "Dicas e treino"
   },
   {
-   "id": "-bNJqL3zxLg",
-   "title": "Rafael Lovato Jr: What to Do When You Feel Like Quitting",
-   "channel": "Bernardo Faria",
-   "lang": "en",
-   "published": "2026-11-30T20:00:08+00:00",
-   "topic": "Dicas e treino"
-  },
-  {
    "id": "uQojCFsQ28g",
    "title": "Trashy BJJ Coaches Make Me Cringe",
    "channel": "Knight Jiu-Jitsu",
    "lang": "en",
    "published": "2026-11-30T19:31:39+00:00",
    "topic": "Dicas e treino"
-  },
-  {
-   "id": "tEfNocolJIQ",
-   "title": "Dorian Olivarez's North-South Trap: A Submission Every Way He Moves",
-   "channel": "Bernardo Faria",
-   "lang": "en",
-   "published": "2026-11-29T20:00:31+00:00",
-   "topic": "Finalizações"
   },
   {
    "id": "04wGWoMWF3E",
@@ -175,14 +175,6 @@
    "channel": "Knight Jiu-Jitsu",
    "lang": "en",
    "published": "2026-11-12T17:00:34+00:00",
-   "topic": "Dicas e treino"
-  },
-  {
-   "id": "FgLeBRo3FgE",
-   "title": "How to Spar in Brazilian Jiu-Jitsu",
-   "channel": "Gracie Breakdown",
-   "lang": "en",
-   "published": "2026-11-11T22:24:22+00:00",
    "topic": "Dicas e treino"
   },
   {
