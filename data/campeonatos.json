@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:38:36+00:00",
+ "updated": "2026-12-08T21:47:27+00:00",
  "events": [
   {
    "name": "RIO SUMMER NATIONAL OPEN 2027",
@@ -84,6 +84,18 @@
    "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/UdRAb74y1epTF2xT9aThBbDdNuw/GttqvA../WhatsApp+Image+2026-10-30+at+16.40.53.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/485/informacoes/"
+  },
+  {
+   "name": "MS SUMMER OPEN",
+   "first_day": "2027-01-31",
+   "last_day": "2027-01-31",
+   "city": "",
+   "state": "",
+   "org": "FSMJJ",
+   "cbjje": false,
+   "open": false,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/r3y93uFqmNl4B6yGqHAJwGnlCeg/ijqMug../WhatsApp+Image+2026-11-27+at+09.16.17.jpeg",
+   "url": "https://www.meucombate.com.br/fsmjj/evento/493/informacoes/"
   },
   {
    "name": "World Trial Paraguay Championship",
