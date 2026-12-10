@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:47:27+00:00",
+ "updated": "2026-12-10T00:38:46+00:00",
  "events": [
   {
    "name": "RIO SUMMER NATIONAL OPEN 2027",
@@ -21,7 +21,7 @@
    "state": "SP",
    "org": "CBJJE",
    "cbjje": true,
-   "open": true,
+   "open": false,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/XKDOFvo8KpkZBmGTkugLr1lPqyU/5pVhhA../1787256769935-WhatsApp+Image+2026-08-19+at+18.38.08.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/99/informacoes/"
   },
@@ -87,13 +87,13 @@
   },
   {
    "name": "MS SUMMER OPEN",
-   "first_day": "2027-01-31",
-   "last_day": "2027-01-31",
+   "first_day": "2027-01-30",
+   "last_day": "2027-01-30",
    "city": "",
    "state": "",
    "org": "FSMJJ",
    "cbjje": false,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/r3y93uFqmNl4B6yGqHAJwGnlCeg/ijqMug../WhatsApp+Image+2026-11-27+at+09.16.17.jpeg",
    "url": "https://www.meucombate.com.br/fsmjj/evento/493/informacoes/"
   },
@@ -132,6 +132,30 @@
    "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/q89nzvK4ED1fOsqNroNJya4iEqs/wzcLyA../PAN+01.jpeg",
    "url": "https://www.meucombate.com.br/fpecam/evento/480/informacoes/"
+  },
+  {
+   "name": "PARAUPEBAS OPEN JIU-JITSU ESPORTIVO",
+   "first_day": "2027-04-25",
+   "last_day": "2027-04-25",
+   "city": "Parauapebas",
+   "state": "PA",
+   "org": "FPECAM",
+   "cbjje": false,
+   "open": true,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/F95DAW-_2YKyVfmfqiu1290hTNs/sMapWg../paraupebas+open.jpeg",
+   "url": "https://www.meucombate.com.br/fpecam/evento/482/informacoes/"
+  },
+  {
+   "name": "Evento Notis",
+   "first_day": "2027-11-10",
+   "last_day": "2027-11-10",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "org": "DERMAGEN",
+   "cbjje": false,
+   "open": true,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/YoTHLnFDyoo1KhgslahgcllzQow/d12vkg../1768246520978-7.jpg",
+   "url": "https://www.meucombate.com.br/dermagen/evento/478/informacoes/"
   }
  ]
 }
