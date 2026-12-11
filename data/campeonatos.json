@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:38:46+00:00",
+ "updated": "2026-12-11T03:04:39+00:00",
  "events": [
   {
    "name": "RIO SUMMER NATIONAL OPEN 2027",
@@ -12,18 +12,6 @@
    "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/Drodndv5NmAyBmVBNeS23Y1d48A/Eo8OPA../RIO+SUMMER+SITE+INSCRI%C3%87%C3%83O+1208+X+690.jpg.jpeg",
    "url": "https://www.meucombate.com.br/fjjd-rio/evento/491/informacoes/"
-  },
-  {
-   "name": "Bjj Guaruja Cbjje 2026",
-   "first_day": "2026-12-12",
-   "last_day": "2026-12-12",
-   "city": "Guarujá",
-   "state": "SP",
-   "org": "CBJJE",
-   "cbjje": true,
-   "open": false,
-   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/XKDOFvo8KpkZBmGTkugLr1lPqyU/5pVhhA../1787256769935-WhatsApp+Image+2026-08-19+at+18.38.08.jpeg",
-   "url": "https://www.meucombate.com.br/cbjje/evento/99/informacoes/"
   },
   {
    "name": "O Rei da Selva Open Gi & Nogi",
@@ -110,6 +98,18 @@
    "url": "https://www.meucombate.com.br/cbjje/evento/467/informacoes/"
   },
   {
+   "name": "COPA AMÉRICA 2027 - CBJJE",
+   "first_day": "2027-02-27",
+   "last_day": "2027-02-28",
+   "city": "São Paulo",
+   "state": "SP",
+   "org": "CBJJE",
+   "cbjje": true,
+   "open": false,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/t2BJIb55sfJ_lIgOg0A1PnYb6zo/q716LQ../WhatsApp+Image+2026-12-09+at+15.40.30.jpeg",
+   "url": "https://www.meucombate.com.br/cbjje/evento/494/informacoes/"
+  },
+  {
    "name": "Trial World Mundial Cbjje Rs",
    "first_day": "2027-02-28",
    "last_day": "2027-02-28",
@@ -120,6 +120,30 @@
    "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/nB05_tH2BYB8fnmsKiT35t5mibs/ZWa6zQ../1785264343484-WhatsApp+Image+2026-07-28+at+15.24.48.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/97/informacoes/"
+  },
+  {
+   "name": "Bjj Guaruja Cbjje 2026",
+   "first_day": "2027-03-13",
+   "last_day": "2027-03-13",
+   "city": "Guarujá",
+   "state": "SP",
+   "org": "CBJJE",
+   "cbjje": true,
+   "open": true,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/-n2jrfSGClAYxm83Atx1HFeG5mU/eEp6zg../WhatsApp+Image+2026-12-09+at+18.10.58.jpeg",
+   "url": "https://www.meucombate.com.br/cbjje/evento/99/informacoes/"
+  },
+  {
+   "name": "BJJ PAULISTA - 2027 - CBJJE",
+   "first_day": "2027-03-19",
+   "last_day": "2027-03-21",
+   "city": "São Paulo",
+   "state": "SP",
+   "org": "CBJJE",
+   "cbjje": true,
+   "open": false,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/4oBwFIOJc4kD0RW0IRpszM32F2E/1X9FqA../WhatsApp+Image+2026-12-09+at+15.44.26.jpeg",
+   "url": "https://www.meucombate.com.br/cbjje/evento/495/informacoes/"
   },
   {
    "name": "PAN-AMAZÔNICO DE JIU-JITSU",
