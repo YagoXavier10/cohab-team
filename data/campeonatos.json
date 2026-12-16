@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:40:26+00:00",
+ "updated": "2026-12-16T19:48:03+00:00",
  "events": [
   {
    "name": "RIO SUMMER NATIONAL OPEN 2027",
@@ -84,6 +84,18 @@
    "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/nB05_tH2BYB8fnmsKiT35t5mibs/ZWa6zQ../1785264343484-WhatsApp+Image+2026-07-28+at+15.24.48.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/97/informacoes/"
+  },
+  {
+   "name": "1º ETAPA DO CAMPEONATO ESTADUAL DE JIU JITSU ESPORTIVO DO ESTADO DE MATO GROSSO FJJE MT",
+   "first_day": "2027-03-06",
+   "last_day": "2027-03-07",
+   "city": "Cuiabá",
+   "state": "MT",
+   "org": "FJJE-MT",
+   "cbjje": false,
+   "open": false,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/_0RmLpkBDry4XT1zmUyiKZ6AEm4/j14jUA../IMG_8040.PNG",
+   "url": "https://www.meucombate.com.br/fjje-mt/evento/501/informacoes/"
   },
   {
    "name": "Bjj Guaruja Cbjje 2026",
