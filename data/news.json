@@ -1,49 +1,13 @@
 {
-  "updated_at": "2026-12-16T19:48:02+00:00",
+  "updated_at": "2026-12-17T16:18:50+00:00",
   "source": "Google News",
   "topics": {
     "Jiu-Jitsu": [
       {
-        "title": "Cabo Frio gradua 27 alunos de projeto social de Jiu-Jitsu",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDhsWmRUdlktUFA1cVJjUUFHakpFajEydVJvS05TZW82LUtaWkFwUmU0M1hqVUFfZy1YV1NfYkJ0OGJVd3FFakRMT3lkQ3VyYXFKNHEtNnloUlU0bnhWTVdpVThoZEF1QWk1amVBdjJrSjFyU0ZOc2RjZG5HS0NwT2FQR045ZjlxVHhQOXA4c0VwTHMxcGlFQ1JDUdIBoAFBVV95cUxOVGM0N05BeFdSN1BET0FvZklKUUh2aFZWTy03ZTdWenhWWmw3Y0lhWHdxUThXMU14aDR1UldLb3luWEprbHp5Y0ZySDZOWFhXMWg4LUhqXzZZMUR1UlRxdjBBMVN0eTg3c1gwZUdycUljYlJsSHMzbGsyREhMZ3lmemE4MTR3WVphdEtobkRWb2VKUDJ4VDJ6TUNyUnVCbkZD?oc=5",
-        "source": "Clique Diário",
-        "published": "2026-12-16T17:33:35+00:00"
-      },
-      {
-        "title": "Atleta tocantinense conquista dois títulos mundiais de jiu-jitsu em competição realizada em Dubai",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN0RMNlQ3NmUySXppZndBY1BjY1BUMUhYOFd4NE11WW1DSHc5ZDdGQXliVGxldmhKWG8tRmV3dEdGM3JxYXJRRm5uMFFaVmZtd0xPaDh6Tm1lUTFNRzF1eURyUGhleVhJQVQtR0NKVXVqVUZyaEpTdEU3LWpQYTJjWXhOUzBDbzVxTVptU2ctZlhMWU9Hb194XzQ5T1NkaFZKcVhObUEwaE9YUFBIdUxrSFVtQWpLNFNKem9SS25EcFZaN1plWmJNcEZXNnlyQQ?oc=5",
-        "source": "Canal 63",
-        "published": "2026-12-16T19:26:00+00:00"
-      },
-      {
-        "title": "Festival de Jiu-Jitsu reúne crianças em Cariacica neste sábado",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhZk1DcWI0X0pDQllQdmRCNmlUTVE1MnN1eDJjb0gzVzdqM0dDd2hEc0JLVUoxZGhuNDBZNG9iYzJNS3NWQUxVckxVNVVqN1NuTUc3X1p0c0Z1aUIzRXpSUVBidEZyWlpIOVhwME1n?oc=5",
-        "source": "ES Hoje",
-        "published": "2026-12-16T13:06:30+00:00"
-      },
-      {
-        "title": "Jovens de Três Lagoas vão disputar Europeu de Jiu-Jitsu em Portugal",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU3VtQXBPMEd4Mlk4M3ZmWWZwVHFnTG5VQlQ2eG05NHZhQlRweHNlaDNSZHc4NExhSlFzQVRIbnh3ckZRWGlWNkZqc1UydTg1Y1lObU1sS0plaDFYSEVUQUhvMnMwYzc0MHRCbXVjdm45UkJlT1lNSmd3YTAtVmVXREpGXzczNS1TbC10NWw3TlpYMC15a1drYlU4N2lFV1pJUHJ3SENSSW5WaE1nakxIcnR3?oc=5",
-        "source": "RCN 67",
-        "published": "2026-12-16T13:10:00+00:00"
-      },
-      {
-        "title": "Irmãs atletas de Duas Barras despontam como promessas do Jiu-Jitsu",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1dtZkZ3NGJrZVRkemdfeHVoNDNlaVdSeTE1OVR2Z0stN3RPUUUtOHhncXBEcjVRRVpIaWZHYU5jMmdORlUwV24tZVNmRGJXN0NUS05MWmt0NV9MQmVjZUVEYW5nSXRfbGw5R09yUUgyZGZhNzUxcDYwb2h5cC1QN1JVdk1JNEpGdjdRbk1idHdYREMxNFg0TEdkMTc3QV9YYmpmM1dn?oc=5",
-        "source": "Serra News",
-        "published": "2026-12-16T16:46:34+00:00"
-      },
-      {
-        "title": "Jiu-jitsu promove inclusão de pessoas com deficiência em Chapecó",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLS1xdWlWMlI4eUVlUExTa3VRbjR5akdCV3dJODFob3VKNHVJZWNaSHBpX3lNSi0zYnQ3amZRSURJM1JCNUtyamxIa2JfaXZOX0p4SENIQ21ERndtWURJX216MkhHdUlNdmI5RWpPYXNETjZSVy1OY3VKcXIzZ0xSOHZUenBRYXFiTWhNQWF5YlQzVXIzcWJPRg?oc=5",
-        "source": "ND Mais",
-        "published": "2026-12-16T18:35:23+00:00"
-      },
-      {
-        "title": "Graduação de Jiu-Jitsu reúne 68 atletas e mais de 200 pessoas em Louveira",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01haEZsR0t6ZzRGcUNCWjhqeVVEaVFmMzFWVDFWLTNvTDRBUmMzX1EwR1lrcHZwSlR4SENUdVlsbTA0S1NocWNiOFJwS3htX1lya19lWHZ3UjRBVzdHQlpmYzZCc3oxcEU0N3oxY3lsWUdDN09UUWM4amt4SUU3amtVTmVkVGRHd2k5QXYyb1ZuWGxCWkpPTzZWSDR3dXVMdXRSU3Rwa3pLdmM5VlE?oc=5",
-        "source": "Prefeitura de Louveira",
-        "published": "2026-12-15T15:05:14+00:00"
+        "title": "Delegado do GOI e faixa-preta de Jiu-Jitsu, Maurício Vargas quer fazer história no Tactical Combat 8",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZDlHVXJIck5fZG93bExWbzVsSDUzRTBXSHUxVmhvaWRGeERfeFpUcWpUWG1SZ2N4LVpJWkdxSFVrd2hxbm9mMmZxTXp0V3oyNTBXU0w4TklSRzYyZ05BU245RXdqNEt5QnVPMkpvSlJ4cWJnR0ZoUXNMVHRJaUxMMG1PZ2tMeWkzYkZKakFJWndxUXM2TWJGX2EwMThFM2p4WnZnQkRNb0R3Yl9KUXh3WEZkRlZtbEJKYnNWaF9fb01jemY5QWg2dmFkQWxLcjRyMlNMWmpiZDZxSV9FU3kyY29KVmowamFISjRNVm5B?oc=5",
+        "source": "O Dia",
+        "published": "2026-12-17T14:39:50+00:00"
       },
       {
         "title": "Projeto Cidadão do Futuro promove graduação de alunos de Jiu-Jitsu em Cabo Frio",
@@ -52,16 +16,52 @@
         "published": "2026-12-15T18:01:38+00:00"
       },
       {
-        "title": "Com nova geração de talentos, GFTeam coloca Brasileiro de Jiu-Jitsu entre as prioridades de 2027",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVEpfUWxVbHdwcHNjTU1janNVd3VyN0w1amtjTFBRZEFlWFpQU1lvZEVYUkd1ajY2WlhzaWh2RVo2NmQzQUxhcE9OZzhyT0pJN3BqRWhiNEdZRGtKMkxnb0xPYVJnQXhCM1ZpZ2tMQW5OV1FMZzIzd1ZWZVBYOV9lYXIzLVF1am1sTTNPRXNkdVk3Z2pPOHZrejAwNERvbFhzOVdxNEJuOWNONGNyMGZKWDUtMWFsOUlNUGJnNGJpRDg3V01FWDkxODZaV3QtdS0tMnhZcTllTTFmVDA?oc=5",
-        "source": "UOL",
-        "published": "2026-12-16T12:18:00+00:00"
+        "title": "Esporte: lutador dem Matias Barbosa alcança títulos no jiu-jitsu",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV3g1ZEZYMUtIbXdMbnR2aE54T0R5NFo2Yk9OR21DYnlOLW03M19hTGJVN2QwSDFmb1V3eW56Zjc5X0NhdUYtX0VLNG5RNUpuSVJwOU5VLXlIREJXZE5WS2hGTWRSQkJPRmhaRkdnbnBmcnI4OU4zdVZVTHNWMGVCbF9hYzdEX2F6ZDdGcXpFQk5sREc4Y3ZXeUlkZWZaeXFkRVU3M21CQVZnamlWTXlkQjNkX1ZoYXF0N3R6dk4tMEp5UWs0NHFsMGFwTER1ZURoVkFCMNIB4wFBVV95cUxOdFlwVVUwZFVsUGhMaXNqOVRxdEg2enpFT1BwQjUwMXU4T0Z6N2FXQ1hUMW1vamNkbUFHQmU2cEFUZm0zS0daRUgtdGQ2ODVjaUN2R3JxMkFmZk5FazEwNTUzcnBSajhxZUlRazNiXzFoSHc2N2ItSWQ4bGdjZm5NNGtFV2N2UUtpVi1iYkdUaGotWkpaQUV2SVpPTlhvaml3cGYtRmFieUZzQ1NsWmpZMG5xZ1A5NjdWS1dwTGxfTWZ5YnJIYTVLcUhsd3oyX05PNHBHTGlqLVhRRkZGY281bURlZw?oc=5",
+        "source": "G1",
+        "published": "2026-12-16T21:02:12+00:00"
       },
       {
-        "title": "Atleta de Vargem Alta é campeã no Grand Slam de Jiu-Jitsu",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcU1fZDFGc3Vqd2V5SVliNi1JX2pUclVVSHZqSlZIem9aLVUwcHhHUi1fbTJBU24xLUFmclE0aHduTUNQZUZEWWNka0ZiSEUwY1lyaXB6REVZa05hUWNXem1MQS1lYzhBN3dnVFQtbDREbUpvODBsREM4Y2FGR1dNZ1I3aHBOOW5sSDF1MzJlNTBzN040OUl6Q2xB?oc=5",
-        "source": "conexaoes.com.br",
-        "published": "2026-12-16T00:55:00+00:00"
+        "title": "Pablo Barros, de Friburgo, é ouro em Mundial de Jiu-Jitsu nos EUA",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFBlZTNMVmxYelpCcHp3WVhLdWszVS0tWERxS1ROZ0Q1YU45UHZFWkY1V3dtVUE5RzlveHMzLXdhTm5qdUxoOTVkMDl6MWpadmJ5Rk1seGRTYWExaW5XSGxGNlRNZkhMYkliTnNPQnlYd2hGXzFIdFpmZjBoc0l0Vm9RTlU1c1ktYTlwenBmVjBRdk5BeU5MZHNEWHdPRC1j?oc=5",
+        "source": "Jornal A Voz da Serra",
+        "published": "2026-12-16T20:01:16+00:00"
+      },
+      {
+        "title": "Jiu-Jitsu vai além da competição e amplia seu papel na formação técnica e na defesa pessoal",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGpFdGIxREtSdEZLbDVwUWI5Ql9uMFhXb21mVkNRZzBjZV9iT2Q1Y3BaLVN5ZFZEbFdNRkpqLTM5ZFQ0UnNOcU9KbTVuSFE2VW5lZVBGVWt4OU0yWjV0eUJkcHdIVjZvRWtnT01IajR4VHdTSVhRS05PZHl6WGI3YmpEZ3QzSm01Y3ZtYm1PYkNlM3B2OXE4czhHNmozVmI3OTdCRnhnRXhva2NmVFc1Q0ZQWFJjR0tsZWNLSzRkcEM2MUZ1?oc=5",
+        "source": "A Crítica",
+        "published": "2026-12-16T20:29:57+00:00"
+      },
+      {
+        "title": "- Jornal Panorama",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWZIbGhlbm91V2JXb3NSNkRTd3hoSTNfNDZ3NFdUX2JDRUFBLVFQS0hDb3FGNkR3S2JkM2tadVBzdjZkNE1GV0tkMU5fcG5oTzQ0X2l6c0JvTzZKRF9iVFRrRmlmWThvcjhtQ0NOblpwS2tvcDlDcTd4UUdrWWE4M1ZOTFRZcjBMcUpKVkxUNi1DQVpiRXE0MmQ2UGdIZktMbFdNMGZjUDVXTENrekhLbXp2a3Q4Q1ZM?oc=5",
+        "source": "Jornal Panorama Minas",
+        "published": "2026-12-17T11:51:06+00:00"
+      },
+      {
+        "title": "Silvianópolis terá 1º Encontro de Jiu-Jitsu com participação gratuita neste sábado",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTGxJdzh2Ry10RV9VazJCQWJoQVhUVHRjdDh0ZkxVVE02c3VGVkNnWDhsclNGdnlhTjdfa0tCQTdYREc2VmE4Nl93ZXpNYWFUblBxWlJEcjROc3kzQzNsNVp2ZlNBLUdjY05QaE5QY1dQTTVkZ0RKeTNDaGRSQmw4aXZFQzc4bVpwUmpISHY4Nnc5WWx1bU9XMG5YeWhyb3FKTzBFbjZiR3UxUDJYS2YzNUItYU4tZw?oc=5",
+        "source": "TVUAI",
+        "published": "2026-12-16T21:23:36+00:00"
+      },
+      {
+        "title": "Atleta tocantinense conquista dois títulos mundiais de jiu-jitsu em competição realizada em Dubai",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN0RMNlQ3NmUySXppZndBY1BjY1BUMUhYOFd4NE11WW1DSHc5ZDdGQXliVGxldmhKWG8tRmV3dEdGM3JxYXJRRm5uMFFaVmZtd0xPaDh6Tm1lUTFNRzF1eURyUGhleVhJQVQtR0NKVXVqVUZyaEpTdEU3LWpQYTJjWXhOUzBDbzVxTVptU2ctZlhMWU9Hb194XzQ5T1NkaFZKcVhObUEwaE9YUFBIdUxrSFVtQWpLNFNKem9SS25EcFZaN1plWmJNcEZXNnlyQQ?oc=5",
+        "source": "Canal 63",
+        "published": "2026-12-16T19:26:00+00:00"
+      },
+      {
+        "title": "Cabo Frio gradua 27 alunos de projeto social de Jiu-Jitsu",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDhsWmRUdlktUFA1cVJjUUFHakpFajEydVJvS05TZW82LUtaWkFwUmU0M1hqVUFfZy1YV1NfYkJ0OGJVd3FFakRMT3lkQ3VyYXFKNHEtNnloUlU0bnhWTVdpVThoZEF1QWk1amVBdjJrSjFyU0ZOc2RjZG5HS0NwT2FQR045ZjlxVHhQOXA4c0VwTHMxcGlFQ1JDUdIBoAFBVV95cUxOVGM0N05BeFdSN1BET0FvZklKUUh2aFZWTy03ZTdWenhWWmw3Y0lhWHdxUThXMU14aDR1UldLb3luWEprbHp5Y0ZySDZOWFhXMWg4LUhqXzZZMUR1UlRxdjBBMVN0eTg3c1gwZUdycUljYlJsSHMzbGsyREhMZ3lmemE4MTR3WVphdEtobkRWb2VKUDJ4VDJ6TUNyUnVCbkZD?oc=5",
+        "source": "Clique Diário",
+        "published": "2026-12-16T17:33:35+00:00"
+      },
+      {
+        "title": "Jiu-jitsu promove inclusão de pessoas com deficiência em Chapecó",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLS1xdWlWMlI4eUVlUExTa3VRbjR5akdCV3dJODFob3VKNHVJZWNaSHBpX3lNSi0zYnQ3amZRSURJM1JCNUtyamxIa2JfaXZOX0p4SENIQ21ERndtWURJX216MkhHdUlNdmI5RWpPYXNETjZSVy1OY3VKcXIzZ0xSOHZUenBRYXFiTWhNQWF5YlQzVXIzcWJPRg?oc=5",
+        "source": "ND Mais",
+        "published": "2026-12-16T18:35:23+00:00"
       }
     ],
     "Campeonatos em SP": [
@@ -96,10 +96,10 @@
         "published": "2026-11-30T18:02:41+00:00"
       },
       {
-        "title": "Jovem atleta de Arroio do Sal, Samuel Rolian conquista o bicampeonato mundial de Jiu-Jitsu Kids e...",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd0l3NHdST3NkVVg1QTRKV0VMczNxeWYzZTdqcGd5V2tQb0ZIZVhmMmR6LVQwWFdoeV8zWTFNemRjX1MxalRncFF1d0w0dzBFZUpQOElmNlRwcE9GcUFqdFM2MVI3b044azFScU5JR1dYN3pWRk5HaUwwSHl5WThvVkJXaE9tamh1cGtqckRmSjVFcUx2ZDl6Z1l3YUEzWm5FWHpaTno4MVFNWHJ4d1hxYlpGT3E4RTlIWDBZcWlHMGpyTm91MkVUeEo3UDVkVjVMb05BX3M5Y0M1Q0xYa3Fn?oc=5",
-        "source": "tupancy.com.br",
-        "published": "2026-12-07T12:04:00+00:00"
+        "title": "Atletas de Araçatuba conquistam título mundial e outros dois pódios no jiu-jitsu",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVnZtRF9WUzJReXQzeHh5T1ZBQVdwY2ZLWFRTd0FrREhYcjN1QlRXeXJ3X2stUW8tZ0YwdXN3SFlINWpRSFZDN1MyZjJHcUFCV0pQeDZNSzVUQlhERDh5ZXo4c1ZTVlF1b1FJSVhaUlhrXzE0NWVPU3BLWXVfLW96RVl3VjY4Xy1VQi1wS3MzWUMzLVN5Z0NkRmJ0cGVPZlpfSHhIWjBzaHJ6WmZuVHRlSEVnYU0?oc=5",
+        "source": "Prefeitura Municipal de Araçatuba",
+        "published": "2026-11-30T08:00:00+00:00"
       },
       {
         "title": "Professoras de Passos conquistam três medalhas no Campeonato Mundial de Jiu-Jitsu em São Paulo",
@@ -120,10 +120,10 @@
         "published": "2026-12-07T13:55:41+00:00"
       },
       {
-        "title": "Marcelo Sangalo se pronuncia após polêmica por vitória em campeonato de jiu-jitsu e recebe apoio da mãe, Ivete",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPODh4WFBReXpaZ0U2SnZwOEwzT0RwRXNEZDlaaHQzOENYcC1iWWFvRXh4anEyeDJ1eFZOSGkwWlFHZFQwOFNwM2tONUJBa3ZYT3Z1ajhwcks2dmNtRmNDOTV5ZmJWejNNaV9zZTNpcU5NLXV2Mi1WUnJ4Y21MS2t5elExVlk2S2x5NXFOR1ljWlVmVnBn0gGjAUFVX3lxTFAwNHM4SGtjUmJuRkprS2UzbkpHY2pBNy1takotaEJBVlRCUFFCbW5lczhrMUw3QkFiSlhtSmZKcUlNb1Q2TWF4TE9KTFlreHE0eWtFQUozSDF3SFpYSTBMeTQ2czR5SGNqcjdsb09pcXdVSXhyZ2M5akJINmtEZDEzSmhPb0QtUWhNQ2lxbEdmaTVaRGdJX3NUS0N3NlJidTNiNDQ?oc=5",
-        "source": "G1",
-        "published": "2026-12-01T08:00:00+00:00"
+        "title": "Fabiana Pereira volta a competir e conquista dois títulos no Mundial de Jiu-Jitsu",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVBwcmF4U1l0UldlTXM0cFNMTUgtU25sLXo2Y1FOZWFTdjg5TlV3RlRjQ080MXFJbjRSc0U5MlBTUEpBbWVidzhHbzh3ajd4emtRbC1JUmhVeUJuTlRrNUhUcU1zUXRsNDBaeTBWTTNEQkxnNWFvOV94T1FRRGFxNkdDR2JONTBqVkRMVnppaC0ySENRbzRNWjMyTjhTVU81TzR4aW4wVHcyZw?oc=5",
+        "source": "Roraima 1",
+        "published": "2026-12-03T18:54:35+00:00"
       }
     ],
     "CBJJE, IBJJF e ADCC": [
@@ -134,72 +134,72 @@
         "published": "2026-12-10T15:42:31+00:00"
       },
       {
-        "title": "Felipe Preguiça confirmado no IBJJF GP No-Gi 2027",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWW1tZXVHdE5hZkRxb0dHSFJmeHJWVlQ4U2gtSWpuVTRRZXRYdHFqWTlTMUpxZFljdFROLVYwaU82bjN4cVlnUGl5QXNmRldSYUZGMGpkSTRKU09DWlRRR2xTTzBkUERjX3l2LW54UlZvaHFGSzFyMGpTbHBNQ3FTcWpaWEdnV0k4LVA1VEw3MkVQRXFEaGJOcTg4RTc?oc=5",
-        "source": "FloGrappling",
-        "published": "2026-12-04T15:07:00+00:00"
-      },
-      {
-        "title": "Macaé recebe cerca de 800 competidores no ADCC Latin America Open 2026",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd203d3VfSERQMVEyQTJjNmNEc0djMGgzeVlxSkl2S3BjVVlFY05zODRYVDBlVlhaX29rUV9JLXlVam9QdUZwdUcwQ0ZFQ3ZHcG43VFZ4Y2ZCOHNWejlOZzRjN2xoaXUxVmlSbkFLenZfR1JaUkZFdWhJby1pM3I2MUFpTlI4V0pvd2dnYUJoaWYzRFZhSHJGb1ljeTE3OWJPZzZka2RNOFhqZUxnVU5YNFAyQlU2NUpmZHBwZXNaR3c?oc=5",
-        "source": "Prefeitura de Macaé",
-        "published": "2026-12-12T19:41:00+00:00"
-      },
-      {
         "title": "Victor Tupac conquista bronze no Mundial de Jiu-Jitsu e título de bicampeão do Norte no xadrez",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdjFoV25EeWhVYnFvZVBFeTZnMDhELWpnZUdVTWdfSTFHczI0eTlFamdTemhKZTdSQTl4UTJGNmg0SmQtTl9sWEtjSmMxMmh1UEtGWnpHcllqNXAwUlNwVktkYVV4VUhJTHdheERSV3N6b0p2NUFFcTZwZ09iclZfUFZqSUdaQ2pkdk51d3JwaW9pbVg0dWY3R1VLR2FGUnlrUmg1LWJVS29Scm5iOElOeTlpRTh1Q3hBMGNxVDNKYll4TG1JWFJEbUdGSm4xTi1rNTdKNVBCQW95RmVIMWMw?oc=5",
         "source": "Diário do Amapá",
         "published": "2026-12-10T18:58:02+00:00"
       },
       {
-        "title": "Marília conquista título mundial de Jiu-Jitsu com atleta de apenas 10 anos",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVjI1aGlyU1Q2Sm5faUJhVmw3eXBRWW4weDh3S3dMNEdhaUk3RmpvZkNMRk1XUFJURmszSDFObU1iV3Q3THFDX0Q3N0ZveTJ5SlpSOUFHQlhKQjF4YXZrTlJQUFBBby1aVDdyUkFiSm9vYUtsWDlKeE9ERGh4UUpDQ1lCYjdQZzdsZDhoeGpkQ3ZLbmlNVGNUUS1MLWowWU5XYU9JMHVtSThBNURWQmFnU1VkbDFuVXc?oc=5",
-        "source": "Conexão Marília",
-        "published": "2026-12-10T03:51:31+00:00"
+        "title": "Fabiana Pereira volta a competir e conquista dois títulos no Mundial de Jiu-Jitsu",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVBwcmF4U1l0UldlTXM0cFNMTUgtU25sLXo2Y1FOZWFTdjg5TlV3RlRjQ080MXFJbjRSc0U5MlBTUEpBbWVidzhHbzh3ajd4emtRbC1JUmhVeUJuTlRrNUhUcU1zUXRsNDBaeTBWTTNEQkxnNWFvOV94T1FRRGFxNkdDR2JONTBqVkRMVnppaC0ySENRbzRNWjMyTjhTVU81TzR4aW4wVHcyZw?oc=5",
+        "source": "Roraima 1",
+        "published": "2026-12-03T18:54:35+00:00"
       },
       {
-        "title": "Amazonense Daniel Záu conquista título mundial de jiu-jitsu na categoria kids, em São Paulo",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeFc2N2loUkNiM0Nhdmo3S3V0T3o5YWE3WWRoaWI2VEY3NzNrVC1vdDV4bUozanpQUXRfS0o1NGRad0gzZ2ZjYjVyX2F0QkFKbU42a0c5MEd0Mnhxa3E5a25naGdsMWRHaXJLLU5KVVR5VWNlcjFTNG8ySUVlbUFRNHE1elUzM0lSTGZJMlRqdmJHWHVsMVloLVBPcEpXczJwYkdlVTJtUDBtMUtzNEJnNVozVzVld21VeEZ6TjlDZElNaHAz0gHMAUFVX3lxTE1TT3ZwLUZuN3dTU1h1dEZRSjU3UlI5S2NFTF9TZy01enVLb3owR1Q3X3otMXQ3TnFLUmhWZHd1NUJjLTBud3hhTGpWT3JYaGVYakVuM19wbUxra3ZaSEEwUlZfcE12QlJXZUxQVGQtZGdmRzYxM09NZGwxaWI2SWN4ZHNiQzh5SXRsT2NLb3I1eW1WZGcySjhiYkZEZ21yRU8zbVBBSXZ4WHhqd2p3ZGpaWHRZTW9YZG9ybFY5REZTZ1AtM3hFcW1pTEs3cg?oc=5",
-        "source": "Portal Esporte Manaus",
-        "published": "2026-12-12T21:01:45+00:00"
+        "title": "Pablo Barros, de Friburgo, é ouro em Mundial de Jiu-Jitsu nos EUA",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFBlZTNMVmxYelpCcHp3WVhLdWszVS0tWERxS1ROZ0Q1YU45UHZFWkY1V3dtVUE5RzlveHMzLXdhTm5qdUxoOTVkMDl6MWpadmJ5Rk1seGRTYWExaW5XSGxGNlRNZkhMYkliTnNPQnlYd2hGXzFIdFpmZjBoc0l0Vm9RTlU1c1ktYTlwenBmVjBRdk5BeU5MZHNEWHdPRC1j?oc=5",
+        "source": "Jornal A Voz da Serra",
+        "published": "2026-12-16T20:01:16+00:00"
+      },
+      {
+        "title": "Aos 6 anos, atleta de Jacareí conquista título mundial de jiu-jitsu",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdDJ1QVZVeXBoYURDZXRiU1J4ZXU1VVkyU0RnYUxRdlhPQVN3YlptZ1M4NkpoOGRGaTlYTldma0M4MU9vTlNubGZDSkZxdlFIU1ViUzgzdDBxR0lZVzRxRDdtaVlnTkxjV19kTmp6d203RWlTa252dURjdlUycHBQeXZha2FvR3Uwam5OWUhVakdDazRQRGdBOGhsNk0?oc=5",
+        "source": "Portal AquiVale",
+        "published": "2026-12-08T00:01:55+00:00"
+      },
+      {
+        "title": "Macaé recebe cerca de 800 competidores no ADCC Latin America Open 2026",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSkhSZ05IYnV4dWoyM19FbnZtbFVadjR6dzR3clBwN3gzM2cxQVc1M2tjZkNobGFTNFkwbDZaMEN6YzdBQlJFMElDbFhXVnhaSHhIOXFfSDBKUzdVeDJyV2NMLVVXR0RDWERWMEtCdngtRktfOG1MX0UxWW1hdXh4YURUY21VUEtrdkV2OUNjRlE2NWxMXzJKOEFJaGlxWHJoNV9PYXV3UmJZNUxwOFdZTW1ZZUsxRXcydTVad1l0bw?oc=5",
+        "source": "GF Esporte",
+        "published": "2026-12-13T10:33:41+00:00"
       }
     ],
     "MMA e grappling": [
       {
-        "title": "Diego Lopes é recebido com festa em Manaus após vitória no UFC 335",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdzhhUkpaTDJGWV9tTzFwY0s3LTkwVU1sT1Z2Y2dvTEx6WDZrZWo1TkxQeGhBRW4zVGF0WEtYX1lUc3JYM2VHOUo1dVctY0JpbXA5VzNCTjd5MGwzRXJZT290TkhxYS1lb2JtNGJTTGNtY2ZqbDlNVEp6TnRXMVhGcm9oejcwbG1KdDhteUhxTEUxcGdORzk2QWV3Yk1nQVBCdFFPZ0liNFJlOVgwMjdjOTJjUWIwZVE?oc=5",
-        "source": "ESPN Brasil",
-        "published": "2026-12-16T18:23:39+00:00"
+        "title": "UFC 335: onde assistir, horário e card completo com Charles do Bronx, Diego Lopes e Alex Poatan",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSXEwVWhMQjhueUxvX202UF9NMHJHd2NrTFpIN3ZOcFJTRkstWjBxLWsyb0xkVnktX2IzVGRoYmVya1lCbXNQQlF2Y3lBZWNFUTdyX1pZTEI1Qnl3cmdsdkQ3UXNoSkVzMWZURk9lTGlSYW5jZXVmcy13N3VxcXZuUzNiYllWZlFZN09xSG9LQUQ3Vk9TdlFVZ3I0NWVZRmQySGhMWmdpdnJna3IwU0VURHJMeFRUTS0tZU9MYUdzaDNkR1Y4a3djSUJhT0YwUXN4amdWWjJzenE?oc=5",
+        "source": "Estadão",
+        "published": "2026-12-17T11:49:16+00:00"
       },
       {
-        "title": "Mateus Soares",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12RG03U0QyUTJYaFBRY3RyNExHZVEtQ1VLQU1vTi02b1JEWDIwYm1CRk1YQkdHd3VlRHJTS0RiSXFUbzBCSnFfOVhxbDU3V2lnNWJIUW0tQQ?oc=5",
-        "source": "UFC.com.br",
-        "published": "2026-12-16T16:02:48+00:00"
+        "title": "BNDES e MMA firmam acordo para projetos sustentáveis na BR-319",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3M3ZGUtNlRfeEJiM1Y4eUI1dTRseHVEV242VkxPT3M1Q1psMm92VUlFQnV6QVd0dVRMV1VkVkxBSGVsb3VNOW0ySnlQOGZCRW11MlJBOXp5RENfVTl6UVRsVldDY3JpZ0FJWk5NMUd1RU5TZkJGUVI1ZzRUaVNYcm52d1VDelFyUnp6TkE3ZlNCSGhTbEh2Vg?oc=5",
+        "source": "Agência iNFRA",
+        "published": "2026-12-17T10:52:30+00:00"
       },
       {
-        "title": "Campeão no UFC, Diego Lopes é recebido com festa em bairro onde nasceu em Manaus; assista",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUXJKLThqSTQ1VmV4SmZHbUlwVWcxV003TTBweGFTeEhwLWJwVnROVlBlTkxUc3JGVTJsTnNCaUZEcTFtOC1IR3NSclRobzBtRHNrOFp3X1V6dDhVcTBYU0ljQlNYS1VjQ1UzekU1LVRURlBPbkFiNmluc3ZxUm5DT1dXNEhUNlVpdWFGeHNiQ2cxdVoteHZmZkZ0QkRpdGlmeVJZc3lEQ0kzSExoUWFONEJDODhmSmRvY0k0YXBycllhdGRjOXN0SUZJOGdxSi1BekZCd0pxblbSAecBQVVfeXFMTk9iUUJmZ01tUVhicmNsSGNiVkhJc0NXY1RXSnlkWm82dUlOa09HTVdJNWQ0OTlhQXExYjJnbUVsNGdjeU5TVFg0bi1CZWdhdUZQVTVEYkplbVkwQ2VMQ0gxelpQS3RjNUFhOUJYa0RVWGptUDhQaUJvR0YtNTdZN0ZyUnVESGIxWUt4cUxqaU9WbTdxV011WTc4Y1lNcEJiU0JMTk96VFh0aXBtTkg2YVFpVUMwaUJwSHNBb2FMUXU5M3NVTEdFMXdfaUxDbEhtQmU2YU9BemNqeDBTQ21PY0hlNkhvOThv?oc=5",
-        "source": "ge",
-        "published": "2026-12-16T13:45:04+00:00"
-      },
-      {
-        "title": "Charles Do Bronx descarta aposentadoria após derrota no UFC: \"Leão ferido ainda é um leão\"",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNG5icGVUMU5VY2xPYVp6YTFCcFdaT0NMLVdtb0toLVdsbXJWME45alhiVDZJbmtISTFTQTZkME42SjNzbkVmaU4tbkhuSDF1Vm5xa0UwMU4zWE9sdXBoSmFlRm9tSk9XTHVfWjRyVnNsZFE1eHlyLXk3dExjMlZGa3B0VE1vMzFHVFJfeExTcVJxYmFtTHFKa0lNUXI4YmxKekdWM25CZW43YmFwV28yYWJOLW02Z3RSUk13cmFPYi1PMEpPUmdkcEQ5OXBlU21iTWhZazR3MlFmTW1uUlA0UlNkWnlqaFlBckYwenVVTHY?oc=5",
+        "title": "Secreto, esvaziado e seguro! Como foi o evento de MMA com torcidas organizadas",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcy1mX0JmS3RxTFRQVHJGYmhUSFVPUFV2Um5wSHlJendyeEgzRFppUkNTYmh2OFFNQWVPbnpEQTdVcWNiM0dKYXRBUGdhWFRiTXU5S3IyLVR6UWU1U2J4X2ZkSHBOTlZITUQ2aExBX2MtdWZRbDFKYTUxNS0xLVRldFdJSVdDVHVkbUcyU1RGZjJWQnZmNFlLclhkWHZZYXd1NTBpdk5OSnlyQlFLZzZGa2JERXl2dE9mUlFYdHFXVUZXRzU5WmFWdXU0VU5kRlhlUXhmVjAwTW1kQWtLbFNrcExn?oc=5",
         "source": "UOL",
-        "published": "2026-12-16T13:53:44+00:00"
+        "published": "2026-12-17T12:55:34+00:00"
       },
       {
-        "title": "Enamed: curso de Medicina da UFC em Sobral é o único com conceito máximo no Ceará",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV1VzdlNtUEZ2OWxad1JfWC00VGhzUUNub1QwRDBnVS05T2ZfWmY3aHp0WmZ5cndDLVUwMXBfR2JKTWt0d0xwdzltV3FkSlJtNmtqZjlQSHJCdFR2NlRUaEZCaHhvX19za1doU05WU0lXV3hwY05JOHRWdy13ZlJ4bkV4NzdNVE9nRjBfMFFyQkI0ZHZKam5QM3ZOa0xVV0c2VXowekJpMzRLNVpNbS10MWVEeENmcTJzRDVTdGxDTHAwODhKX3gyTmpYWXBVZzR0ZUE?oc=5",
-        "source": "O POVO",
-        "published": "2026-12-16T13:30:00+00:00"
+        "title": "UFC surpreende e marca duelo entre Caio Borralho e Gregory Robocop para evento em Fevereiro",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYjZBZEVRRVRDbnZtSzM0LUc3dWJ3WDFiVEtGOEZUNjFIczFPMVIwOEdWWWNDTlN1SExZeURaZzNUTDM2WWpwSi1GdEdYYXlieTB5OWJ3MGdYYVd3UWJ4S2ZsLXZfUGFHdFVmTmpWTC1NajlyaXJ4WHNySHZYcDA1WXNFSDB0anJQbnMxSDJqUDRQamozYWxUUnFqSjBPMTR0elItdk9iWFdBZ19MdWZDZkd4QW5fc3pFNlJv?oc=5",
+        "source": "ESPN Brasil",
+        "published": "2026-12-16T19:50:00+00:00"
       },
       {
-        "title": "Endemol, PodPah e Fúria apostam no MMA com gamificação para atrair jovens",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVzdvMG03NlNqVjhBQUFPdXlFWG9HTnE2TEhSRWJnN0Q3RVJoZjc2aXN0THdJTUs5R0JxaVR1YVBRNW8wTmtqOHVNTzBWaFNUUUN6MzRGVVhIUWZjWEFmTFI0RlFKaFpfaWVvc19iNnZ2MjNDakozeUhjLXFhMDNDVndjNVViVFJ5b1UwU3FaLU5RTFp2?oc=5",
-        "source": "Times Brasil | CNBC",
-        "published": "2026-12-16T19:15:00+00:00"
+        "title": "Coleção Vanguarda: dez jovens escritores da Rede Cuca lançam seus primeiros livros em parceria com a Editora UFC",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPekVCWHlKaDR1RHh6YWM4cFBvdXRqS3o0Qk0ybDVEZllhczhrelJKWUhsOUdCdW51QXpveU1ZT3ZpNHpyRHQzUUlCSDlnVlIwUnhGTUlEYU1sMVF0VW1CVDhjMnVJS2RoLWsyZmZQaXh5TENwZldPSGdNN1BYdEY5NTNtMmxTd3BOYVB0QlpwVkVjOHpHV0xMRC1yUWNfQUl3cnZDY1JvSGRUb1lPUWtELUc0bnd4cndMWWRCcWQtRE5qa0swcTY5SnNzZnZpNE1EeWxtU2hLNUtYQ1JQX2pCWWJVaVZlWE0?oc=5",
+        "source": "Prefeitura de Fortaleza",
+        "published": "2026-12-17T15:39:46+00:00"
+      },
+      {
+        "title": "Guilherme Uriel",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ka3FoYWRpRzVMdWNvRVZJUmtTZ195LXlzYVFuZ2tCSnNrU2FVZW11Y1A0WnI5eWhENE01WURyUUwzU00xaFZOU2JfQmxtdDU0cGNRTzNjYV82Zw?oc=5",
+        "source": "UFC.com.br",
+        "published": "2026-12-17T03:08:14+00:00"
       }
     ]
   }
