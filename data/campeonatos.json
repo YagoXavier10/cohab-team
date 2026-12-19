@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:05:02+00:00",
+ "updated": "2026-12-19T15:23:18+00:00",
  "events": [
   {
    "name": "RIO SUMMER NATIONAL OPEN 2027",
@@ -58,7 +58,7 @@
    "org": "CBJJE",
    "cbjje": true,
    "open": true,
-   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/UdRAb74y1epTF2xT9aThBbDdNuw/GttqvA../WhatsApp+Image+2026-10-30+at+16.40.53.jpeg",
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/EYqaqLUW9ixFsovoHe61j4hj_n8/qmAlKQ../P%C3%B4ster+Ta%C3%A7a+S%C3%A3o+Paulo+2027.png",
    "url": "https://www.meucombate.com.br/cbjje/evento/485/informacoes/"
   },
   {
@@ -240,6 +240,18 @@
    "open": false,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/Ee53zFGLKvkOL1PX5l6tU2lOP74/JwpORw../IMG_8043.PNG",
    "url": "https://www.meucombate.com.br/fjje-mt/evento/506/informacoes/"
+  },
+  {
+   "name": "5° ETAPA DO CAMPEONATO ESTADUAL DE JIU JITSU ESPORTIVO DO ESTADO DE MATO GROSSO FJJE MT",
+   "first_day": "2027-11-06",
+   "last_day": "2027-11-07",
+   "city": "Cuiabá",
+   "state": "MT",
+   "org": "FJJE-MT",
+   "cbjje": false,
+   "open": false,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/p2VRMBSCUiev_PM_xzoC_9Fhb8o/nUci1g../IMG_8044.PNG",
+   "url": "https://www.meucombate.com.br/fjje-mt/evento/507/informacoes/"
   },
   {
    "name": "Evento Notis",
