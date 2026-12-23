@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:25:49+00:00",
+ "updated": "2026-12-23T17:03:25+00:00",
  "events": [
   {
    "name": "RIO SUMMER NATIONAL OPEN 2027",
@@ -50,18 +50,6 @@
    "url": "https://www.meucombate.com.br/cbjje/evento/485/informacoes/"
   },
   {
-   "name": "MS SUMMER OPEN",
-   "first_day": "2027-01-30",
-   "last_day": "2027-01-30",
-   "city": "",
-   "state": "",
-   "org": "FSMJJ",
-   "cbjje": false,
-   "open": true,
-   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/r3y93uFqmNl4B6yGqHAJwGnlCeg/ijqMug../WhatsApp+Image+2026-11-27+at+09.16.17.jpeg",
-   "url": "https://www.meucombate.com.br/fsmjj/evento/493/informacoes/"
-  },
-  {
    "name": "COPA AMÉRICA 2027 - CBJJE",
    "first_day": "2027-02-27",
    "last_day": "2027-02-28",
@@ -69,7 +57,7 @@
    "state": "SP",
    "org": "CBJJE",
    "cbjje": true,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/t2BJIb55sfJ_lIgOg0A1PnYb6zo/q716LQ../WhatsApp+Image+2026-12-09+at+15.40.30.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/494/informacoes/"
   },
@@ -93,7 +81,7 @@
    "state": "MT",
    "org": "FJJE-MT",
    "cbjje": false,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/_0RmLpkBDry4XT1zmUyiKZ6AEm4/j14jUA../IMG_8040.PNG",
    "url": "https://www.meucombate.com.br/fjje-mt/evento/501/informacoes/"
   },
@@ -117,7 +105,7 @@
    "state": "SP",
    "org": "CBJJE",
    "cbjje": true,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/4oBwFIOJc4kD0RW0IRpszM32F2E/1X9FqA../WhatsApp+Image+2026-12-09+at+15.44.26.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/495/informacoes/"
   },
@@ -153,7 +141,7 @@
    "state": "SP",
    "org": "CBJJE",
    "cbjje": true,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/tVDVd7fIJOSl9HTEKT__Q4kNNMA/osEQfw../Cartaz+CBJJE+Sul-Americano+2027.png",
    "url": "https://www.meucombate.com.br/cbjje/evento/496/informacoes/"
   },
@@ -177,7 +165,7 @@
    "state": "MT",
    "org": "FJJE-MT",
    "cbjje": false,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/PMNnoNIDCGzK6Rl-irgVe0vy2Fk/xK1flg../IMG_8041.PNG",
    "url": "https://www.meucombate.com.br/fjje-mt/evento/504/informacoes/"
   },
@@ -189,7 +177,7 @@
    "state": "SP",
    "org": "CBJJE",
    "cbjje": true,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/hQf9m1ogFdsobjxHYnTJJO7_YYQ/3SMnSQ../WhatsApp+Image+2026-12-10+at+16.34.22.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/497/informacoes/"
   },
@@ -213,7 +201,7 @@
    "state": "MT",
    "org": "FJJE-MT",
    "cbjje": false,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/vXnzM1uSydqf-Qj7iujOUQcqsa4/0HzHJQ../IMG_8042.PNG",
    "url": "https://www.meucombate.com.br/fjje-mt/evento/505/informacoes/"
   },
@@ -225,7 +213,7 @@
    "state": "MT",
    "org": "FJJE-MT",
    "cbjje": false,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/Ee53zFGLKvkOL1PX5l6tU2lOP74/JwpORw../IMG_8043.PNG",
    "url": "https://www.meucombate.com.br/fjje-mt/evento/506/informacoes/"
   },
@@ -237,7 +225,7 @@
    "state": "MT",
    "org": "FJJE-MT",
    "cbjje": false,
-   "open": false,
+   "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/p2VRMBSCUiev_PM_xzoC_9Fhb8o/nUci1g../IMG_8044.PNG",
    "url": "https://www.meucombate.com.br/fjje-mt/evento/507/informacoes/"
   },
