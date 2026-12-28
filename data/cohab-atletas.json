@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "cbjje": [
   {
    "year": 2026,
@@ -9915,9 +9915,9 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "Pan-Americano CBJJE - Juvenil, Adulto e Master",
+   "event": "Mundial de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Master 2 / Preta / Médio",
+   "cat": "Feminino / Master 3 / Preta / Médio",
    "athlete": "Antonia Cynthia dos Reis Souza",
    "kids": false,
    "alone": false,
@@ -9926,9 +9926,9 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "Mundial de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "event": "Pan-Americano CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Master 3 / Preta / Médio",
+   "cat": "Feminino / Master 2 / Preta / Médio",
    "athlete": "Antonia Cynthia dos Reis Souza",
    "kids": false,
    "alone": false,
@@ -10652,6 +10652,17 @@
   {
    "year": 2025,
    "place": 1,
+   "event": "Sul-Americano de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 2 / Roxa / Meio-Pesado",
+   "athlete": "Fernando Costa de Oliveira",
+   "kids": false,
+   "alone": true,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
+  },
+  {
+   "year": 2025,
+   "place": 1,
    "event": "BJJ Internacional CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 2 / Roxa / Pesado",
@@ -10663,7 +10674,7 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "Sul-Americano de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "event": "São Paulo Open Internacional - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 2 / Roxa / Meio-Pesado",
    "athlete": "Fernando Costa de Oliveira",
@@ -10680,17 +10691,6 @@
    "athlete": "Fernando Costa de Oliveira",
    "kids": false,
    "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
-  },
-  {
-   "year": 2025,
-   "place": 1,
-   "event": "São Paulo Open Internacional - Juvenil, Adulto e Master",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 2 / Roxa / Meio-Pesado",
-   "athlete": "Fernando Costa de Oliveira",
-   "kids": false,
-   "alone": true,
    "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
   },
   {
@@ -10773,17 +10773,6 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "São Paulo Open Internacional - Kids",
-   "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Branca / Super-Pesado",
-   "athlete": "G. Meneses",
-   "kids": true,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
-  },
-  {
-   "year": 2025,
-   "place": 1,
    "event": "Pan-Americano CBJJE - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Branca / Pesado",
@@ -10806,13 +10795,13 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "BJJ Paulista Kids GI e No GI CBJJE",
+   "event": "São Paulo Open Internacional - Kids",
    "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Branca / Pesado",
+   "cat": "Feminino / Infanto-Juvenil B / Branca / Super-Pesado",
    "athlete": "G. Meneses",
    "kids": true,
    "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
   },
   {
    "year": 2025,
@@ -10828,9 +10817,9 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "Final Estadual FESP CBJJE - Kids",
+   "event": "BJJ Paulista Kids GI e No GI CBJJE",
    "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Branca / Extra-Pesadíssimo",
+   "cat": "Feminino / Infanto-Juvenil B / Branca / Pesado",
    "athlete": "G. Meneses",
    "kids": true,
    "alone": false,
@@ -10842,6 +10831,17 @@
    "event": "BJJ Nacional Kids CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Branca / Pesado",
+   "athlete": "G. Meneses",
+   "kids": true,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
+  },
+  {
+   "year": 2025,
+   "place": 1,
+   "event": "Final Estadual FESP CBJJE - Kids",
+   "circuit": "CBJJE / FESP",
+   "cat": "Feminino / Infanto-Juvenil B / Branca / Extra-Pesadíssimo",
    "athlete": "G. Meneses",
    "kids": true,
    "alone": false,
@@ -10993,7 +10993,7 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "São Paulo Open Internacional - Kids",
+   "event": "Mundial Kids CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Infanto-Juvenil B / Branca / Pena",
    "athlete": "I. Blanco",
@@ -11004,7 +11004,7 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "Mundial Kids CBJJE",
+   "event": "São Paulo Open Internacional - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Infanto-Juvenil B / Branca / Pena",
    "athlete": "I. Blanco",
@@ -12005,17 +12005,6 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "São Paulo Open Internacional - Kids",
-   "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Laranja / Meio-Pesado",
-   "athlete": "M. Souza",
-   "kids": true,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
-  },
-  {
-   "year": 2025,
-   "place": 1,
    "event": "Pan-Americano CBJJE - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
@@ -12038,6 +12027,17 @@
   {
    "year": 2025,
    "place": 1,
+   "event": "São Paulo Open Internacional - Kids",
+   "circuit": "CBJJE / FESP",
+   "cat": "Feminino / Infanto-Juvenil B / Laranja / Meio-Pesado",
+   "athlete": "M. Souza",
+   "kids": true,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
+  },
+  {
+   "year": 2025,
+   "place": 1,
    "event": "Mundial NoGi - CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B NoGi / Laranja / Médio",
@@ -12045,17 +12045,6 @@
    "kids": true,
    "alone": false,
    "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1410/1"
-  },
-  {
-   "year": 2025,
-   "place": 1,
-   "event": "BJJ Paulista Kids GI e No GI CBJJE",
-   "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
-   "athlete": "M. Souza",
-   "kids": true,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
   },
   {
    "year": 2025,
@@ -12082,7 +12071,7 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "Final Estadual FESP CBJJE - Kids",
+   "event": "BJJ Paulista Kids GI e No GI CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
    "athlete": "M. Souza",
@@ -12099,6 +12088,17 @@
    "athlete": "M. Souza",
    "kids": true,
    "alone": true,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
+  },
+  {
+   "year": 2025,
+   "place": 1,
+   "event": "Final Estadual FESP CBJJE - Kids",
+   "circuit": "CBJJE / FESP",
+   "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
+   "athlete": "M. Souza",
+   "kids": true,
+   "alone": false,
    "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
   },
   {
@@ -12137,9 +12137,9 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "BJJ Internacional CBJJE - Juvenil, Adulto e Master",
+   "event": "Sul-Americano de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 5 / Preta / Pesado",
+   "cat": "Masculino / Master 5 / Preta / Super-Pesado",
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": false,
@@ -12148,9 +12148,9 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "Sul-Americano de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "event": "BJJ Internacional CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 5 / Preta / Super-Pesado",
+   "cat": "Masculino / Master 5 / Preta / Pesado",
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": false,
@@ -12544,17 +12544,6 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "São Paulo Open Internacional - Kids",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Infanto-Juvenil a / Branca / Pesado",
-   "athlete": "R. D'Oliveira",
-   "kids": true,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
-  },
-  {
-   "year": 2025,
-   "place": 1,
    "event": "Pan-Americano CBJJE - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Infanto-Juvenil a / Branca / Meio-Pesado",
@@ -12577,13 +12566,13 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "BJJ Paulista Kids GI e No GI CBJJE",
+   "event": "São Paulo Open Internacional - Kids",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Infanto-Juvenil a / Branca / Meio-Pesado",
+   "cat": "Masculino / Infanto-Juvenil a / Branca / Pesado",
    "athlete": "R. D'Oliveira",
    "kids": true,
    "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
   },
   {
    "year": 2025,
@@ -12599,12 +12588,12 @@
   {
    "year": 2025,
    "place": 1,
-   "event": "Final Estadual FESP CBJJE - Kids",
+   "event": "BJJ Paulista Kids GI e No GI CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Infanto-Juvenil a / Branca / Meio-Pesado",
    "athlete": "R. D'Oliveira",
    "kids": true,
-   "alone": true,
+   "alone": false,
    "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
   },
   {
@@ -12616,6 +12605,17 @@
    "athlete": "R. D'Oliveira",
    "kids": true,
    "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
+  },
+  {
+   "year": 2025,
+   "place": 1,
+   "event": "Final Estadual FESP CBJJE - Kids",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Infanto-Juvenil a / Branca / Meio-Pesado",
+   "athlete": "R. D'Oliveira",
+   "kids": true,
+   "alone": true,
    "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1487/1"
   },
   {
@@ -13886,7 +13886,7 @@
   {
    "year": 2025,
    "place": 2,
-   "event": "São Paulo Open Internacional - Kids",
+   "event": "Mundial Kids CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil a / Cinza/Amarela / Extra-Pesadíssimo 3",
    "athlete": "I. Estevao",
@@ -13897,7 +13897,7 @@
   {
    "year": 2025,
    "place": 2,
-   "event": "Mundial Kids CBJJE",
+   "event": "São Paulo Open Internacional - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil a / Cinza/Amarela / Extra-Pesadíssimo 3",
    "athlete": "I. Estevao",
@@ -14469,7 +14469,7 @@
   {
    "year": 2025,
    "place": 2,
-   "event": "São Paulo Open Internacional - Kids",
+   "event": "Pan-Americano CBJJE - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil a / Cinza/Amarela / Pesado",
    "athlete": "M. Mizukami",
@@ -14480,7 +14480,7 @@
   {
    "year": 2025,
    "place": 2,
-   "event": "Pan-Americano CBJJE - Kids",
+   "event": "São Paulo Open Internacional - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil a / Cinza/Amarela / Pesado",
    "athlete": "M. Mizukami",
@@ -14689,7 +14689,7 @@
   {
    "year": 2025,
    "place": 2,
-   "event": "Festival de Verão de Jiu-Jitsu CBJJE",
+   "event": "BJJ Paulista GI e No GI CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Adulto / Roxa / Meio-Pesado",
    "athlete": "Maia Macarena Mansilla",
@@ -14700,7 +14700,7 @@
   {
    "year": 2025,
    "place": 2,
-   "event": "BJJ Paulista GI e No GI CBJJE",
+   "event": "Festival de Verão de Jiu-Jitsu CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Adulto / Roxa / Meio-Pesado",
    "athlete": "Maia Macarena Mansilla",
@@ -15140,7 +15140,7 @@
   {
    "year": 2025,
    "place": 2,
-   "event": "Final Estadual FESP CBJJE - Kids",
+   "event": "BJJ Nacional Kids CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil a / Cinza/Amarela / Meio-Pesado",
    "athlete": "S. Cavalcanti",
@@ -15151,7 +15151,7 @@
   {
    "year": 2025,
    "place": 2,
-   "event": "BJJ Nacional Kids CBJJE",
+   "event": "Final Estadual FESP CBJJE - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil a / Cinza/Amarela / Meio-Pesado",
    "athlete": "S. Cavalcanti",
@@ -15965,9 +15965,9 @@
   {
    "year": 2025,
    "place": 3,
-   "event": "São Paulo Open Internacional - Kids",
+   "event": "Mundial Kids CBJJE",
    "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Branca / Pesado",
+   "cat": "Feminino / Infanto-Juvenil B / Branca / Super-Pesado",
    "athlete": "G. Ferrari",
    "kids": true,
    "alone": false,
@@ -15976,9 +15976,9 @@
   {
    "year": 2025,
    "place": 3,
-   "event": "Mundial Kids CBJJE",
+   "event": "São Paulo Open Internacional - Kids",
    "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Branca / Super-Pesado",
+   "cat": "Feminino / Infanto-Juvenil B / Branca / Pesado",
    "athlete": "G. Ferrari",
    "kids": true,
    "alone": false,
@@ -16460,17 +16460,6 @@
   {
    "year": 2025,
    "place": 3,
-   "event": "São Paulo Open Internacional - Kids",
-   "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infantil a / Cinza/Amarela / Meio-Pesado",
-   "athlete": "M. Montenegro",
-   "kids": true,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
-  },
-  {
-   "year": 2025,
-   "place": 3,
    "event": "Pan-Americano CBJJE - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infantil a / Cinza/Amarela / Meio-Pesado",
@@ -16483,6 +16472,17 @@
    "year": 2025,
    "place": 3,
    "event": "Mundial Kids CBJJE",
+   "circuit": "CBJJE / FESP",
+   "cat": "Feminino / Infantil a / Cinza/Amarela / Meio-Pesado",
+   "athlete": "M. Montenegro",
+   "kids": true,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1409/1"
+  },
+  {
+   "year": 2025,
+   "place": 3,
+   "event": "São Paulo Open Internacional - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infantil a / Cinza/Amarela / Meio-Pesado",
    "athlete": "M. Montenegro",
@@ -16570,7 +16570,7 @@
   {
    "year": 2025,
    "place": 3,
-   "event": "BJJ Paulista Kids GI e No GI CBJJE",
+   "event": "Brasileiro Kids de Jiu-Jitsu CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Branca / Médio",
    "athlete": "M. Preti",
@@ -16581,7 +16581,7 @@
   {
    "year": 2025,
    "place": 3,
-   "event": "Brasileiro Kids de Jiu-Jitsu CBJJE",
+   "event": "BJJ Paulista Kids GI e No GI CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Branca / Médio",
    "athlete": "M. Preti",
@@ -17010,7 +17010,7 @@
   {
    "year": 2025,
    "place": 3,
-   "event": "São Paulo Open Internacional - Kids",
+   "event": "Pan-Americano CBJJE - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Infantil B / Cinza/Amarela / Meio-Pesado",
    "athlete": "S. Estevao",
@@ -17021,7 +17021,7 @@
   {
    "year": 2025,
    "place": 3,
-   "event": "Pan-Americano CBJJE - Kids",
+   "event": "São Paulo Open Internacional - Kids",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Infantil B / Cinza/Amarela / Meio-Pesado",
    "athlete": "S. Estevao",
@@ -17329,7 +17329,7 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "BJJ Nacional CBJJE",
+   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Master 3 / Marrom / Médio",
    "athlete": "Antonia Cynthia dos Reis Souza",
@@ -17340,7 +17340,7 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "event": "BJJ Nacional CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Master 3 / Marrom / Médio",
    "athlete": "Antonia Cynthia dos Reis Souza",
@@ -18077,7 +18077,7 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "Mundial Kids CBJJE",
+   "event": "Internacional São Paulo Open CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Branca / Pesado",
    "athlete": "G. Meneses",
@@ -18088,7 +18088,7 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "Internacional São Paulo Open CBJJE",
+   "event": "Mundial Kids CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Branca / Pesado",
    "athlete": "G. Meneses",
@@ -18143,9 +18143,9 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "BJJ Paulista GI e No GI",
+   "event": "BJJ Nacional CBJJE",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Infanto-Juvenil B / Verde / Pesadíssimo",
+   "cat": "Masculino / Infanto-Juvenil B / Verde / Extra-Pesadíssimo",
    "athlete": "G. Ribeiro",
    "kids": true,
    "alone": false,
@@ -18154,9 +18154,9 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "BJJ Nacional CBJJE",
+   "event": "BJJ Paulista GI e No GI",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Infanto-Juvenil B / Verde / Extra-Pesadíssimo",
+   "cat": "Masculino / Infanto-Juvenil B / Verde / Pesadíssimo",
    "athlete": "G. Ribeiro",
    "kids": true,
    "alone": false,
@@ -19012,29 +19012,7 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "BJJ Paulista GI e No GI",
-   "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
-   "athlete": "M. Souza",
-   "kids": true,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1067/1"
-  },
-  {
-   "year": 2024,
-   "place": 1,
    "event": "BJJ Nacional CBJJE",
-   "circuit": "CBJJE / FESP",
-   "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
-   "athlete": "M. Souza",
-   "kids": true,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1067/1"
-  },
-  {
-   "year": 2024,
-   "place": 1,
-   "event": "Mundial Kids CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
    "athlete": "M. Souza",
@@ -19067,7 +19045,7 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "Brasileiro Kids - CBJJE",
+   "event": "Internacional São Paulo Open CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
    "athlete": "M. Souza",
@@ -19078,7 +19056,29 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "Internacional São Paulo Open CBJJE",
+   "event": "BJJ Paulista GI e No GI",
+   "circuit": "CBJJE / FESP",
+   "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
+   "athlete": "M. Souza",
+   "kids": true,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1067/1"
+  },
+  {
+   "year": 2024,
+   "place": 1,
+   "event": "Mundial Kids CBJJE",
+   "circuit": "CBJJE / FESP",
+   "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
+   "athlete": "M. Souza",
+   "kids": true,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1067/1"
+  },
+  {
+   "year": 2024,
+   "place": 1,
+   "event": "Brasileiro Kids - CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infanto-Juvenil B / Laranja / Médio",
    "athlete": "M. Souza",
@@ -19111,28 +19111,6 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "BJJ Paulista GI e No GI",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 5 / Preta / Meio-Pesado",
-   "athlete": "Marcelo Goncalves da Silva",
-   "kids": false,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1067/1"
-  },
-  {
-   "year": 2024,
-   "place": 1,
-   "event": "BJJ Paulista GI e No GI",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 5+6 Abs / Preta / Absoluto",
-   "athlete": "Marcelo Goncalves da Silva",
-   "kids": false,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1067/1"
-  },
-  {
-   "year": 2024,
-   "place": 1,
    "event": "Mundial de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 5 / Preta / Meio-Pesado",
@@ -19158,6 +19136,28 @@
    "event": "Pan-Americano de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 5 / Preta / Meio-Pesado",
+   "athlete": "Marcelo Goncalves da Silva",
+   "kids": false,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1067/1"
+  },
+  {
+   "year": 2024,
+   "place": 1,
+   "event": "BJJ Paulista GI e No GI",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 5 / Preta / Meio-Pesado",
+   "athlete": "Marcelo Goncalves da Silva",
+   "kids": false,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/1067/1"
+  },
+  {
+   "year": 2024,
+   "place": 1,
+   "event": "BJJ Paulista GI e No GI",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 5+6 Abs / Preta / Absoluto",
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": false,
@@ -19243,7 +19243,7 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "BJJ Nacional CBJJE",
+   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Juvenil / Branca / Médio",
    "athlete": "Maria Clara Marques de Oliveira",
@@ -19254,7 +19254,7 @@
   {
    "year": 2024,
    "place": 1,
-   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "event": "BJJ Nacional CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Juvenil / Branca / Médio",
    "athlete": "Maria Clara Marques de Oliveira",
@@ -20332,7 +20332,7 @@
   {
    "year": 2024,
    "place": 2,
-   "event": "Mundial Kids CBJJE",
+   "event": "Internacional São Paulo Open CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infantil B / Cinza/Amarela / Médio",
    "athlete": "E. Mizukami",
@@ -20343,7 +20343,7 @@
   {
    "year": 2024,
    "place": 2,
-   "event": "Internacional São Paulo Open CBJJE",
+   "event": "Mundial Kids CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Feminino / Infantil B / Cinza/Amarela / Médio",
    "athlete": "E. Mizukami",
@@ -20915,7 +20915,7 @@
   {
    "year": 2024,
    "place": 2,
-   "event": "Final Estadual FESP CBJJE",
+   "event": "Pan-Americano de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 1 / Branca / Médio",
    "athlete": "Jose Soares de Amorim",
@@ -20926,7 +20926,7 @@
   {
    "year": 2024,
    "place": 2,
-   "event": "Pan-Americano de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "event": "Final Estadual FESP CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 1 / Branca / Médio",
    "athlete": "Jose Soares de Amorim",
@@ -23742,17 +23742,6 @@
   {
    "year": 2023,
    "place": 1,
-   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 3+4 NoGi / Preta / Leve",
-   "athlete": "Edevair Roni da Silva",
-   "kids": false,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/850/1"
-  },
-  {
-   "year": 2023,
-   "place": 1,
    "event": "Sul-Americano GI e NoGi CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 3+4 NoGi / Preta / Leve",
@@ -23767,6 +23756,17 @@
    "event": "Sul-Americano GI e NoGi CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 3+4 Abs Cruzador NoGi / Preta / Absoluto Cruzador",
+   "athlete": "Edevair Roni da Silva",
+   "kids": false,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/850/1"
+  },
+  {
+   "year": 2023,
+   "place": 1,
+   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 3+4 NoGi / Preta / Leve",
    "athlete": "Edevair Roni da Silva",
    "kids": false,
    "alone": false,
@@ -24446,39 +24446,6 @@
   {
    "year": 2023,
    "place": 1,
-   "event": "Internacional Taça São Paulo - CBJJE",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 5+6 Abs / Preta / Absoluto",
-   "athlete": "Marcelo Goncalves da Silva",
-   "kids": false,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
-  },
-  {
-   "year": 2023,
-   "place": 1,
-   "event": "Sul-Americano GI e NoGi CBJJE",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 5 / Preta / Médio",
-   "athlete": "Marcelo Goncalves da Silva",
-   "kids": false,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
-  },
-  {
-   "year": 2023,
-   "place": 1,
-   "event": "Sul-Americano GI e NoGi CBJJE",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 5+6 Abs / Preta / Absoluto",
-   "athlete": "Marcelo Goncalves da Silva",
-   "kids": false,
-   "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
-  },
-  {
-   "year": 2023,
-   "place": 1,
    "event": "Internacional São Paulo Open Sports CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 5+6 Abs / Preta / Absoluto",
@@ -24496,17 +24463,6 @@
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": false,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
-  },
-  {
-   "year": 2023,
-   "place": 1,
-   "event": "BJJ Paulista GI e No GI",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 5 / Preta / Médio",
-   "athlete": "Marcelo Goncalves da Silva",
-   "kids": false,
-   "alone": true,
    "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
   },
   {
@@ -24534,6 +24490,50 @@
   {
    "year": 2023,
    "place": 1,
+   "event": "Internacional Taça São Paulo - CBJJE",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 5+6 Abs / Preta / Absoluto",
+   "athlete": "Marcelo Goncalves da Silva",
+   "kids": false,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
+  },
+  {
+   "year": 2023,
+   "place": 1,
+   "event": "Sul-Americano GI e NoGi CBJJE",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 5 / Preta / Médio",
+   "athlete": "Marcelo Goncalves da Silva",
+   "kids": false,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
+  },
+  {
+   "year": 2023,
+   "place": 1,
+   "event": "Sul-Americano GI e NoGi CBJJE",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 5+6 Abs / Preta / Absoluto",
+   "athlete": "Marcelo Goncalves da Silva",
+   "kids": false,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
+  },
+  {
+   "year": 2023,
+   "place": 1,
+   "event": "BJJ Paulista GI e No GI",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 5 / Preta / Médio",
+   "athlete": "Marcelo Goncalves da Silva",
+   "kids": false,
+   "alone": true,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/849/1"
+  },
+  {
+   "year": 2023,
+   "place": 1,
    "event": "Prime Experience Jiu-Jitsu",
    "circuit": "Circuitos abertos",
    "cat": "Masculino / Master 2 / Preta / Acima 94kg",
@@ -24556,7 +24556,7 @@
   {
    "year": 2023,
    "place": 1,
-   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "event": "Pan-Americano CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Adulto NoGi / Roxa / Meio-Pesado",
    "athlete": "Martin Ortega",
@@ -24567,7 +24567,7 @@
   {
    "year": 2023,
    "place": 1,
-   "event": "Pan-Americano CBJJE",
+   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Adulto NoGi / Roxa / Meio-Pesado",
    "athlete": "Martin Ortega",
@@ -25590,7 +25590,7 @@
   {
    "year": 2023,
    "place": 2,
-   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
+   "event": "Internacional São Paulo Open Sports CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 4 / Branca / Meio-Pesado",
    "athlete": "Roberto Ferreira Junior",
@@ -25612,7 +25612,7 @@
   {
    "year": 2023,
    "place": 2,
-   "event": "Internacional São Paulo Open Sports CBJJE",
+   "event": "Brasileiro de Jiu-Jitsu CBJJE - Juvenil, Adulto e Master",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Master 4 / Branca / Meio-Pesado",
    "athlete": "Roberto Ferreira Junior",
@@ -26173,9 +26173,9 @@
   {
    "year": 2023,
    "place": 3,
-   "event": "Sul-Americano GI e NoGi CBJJE",
+   "event": "Pan-Americano CBJJE",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Mirim / Cinza/Amarela / Médio",
+   "cat": "Masculino / Mirim / Cinza/Amarela / Meio-Pesado",
    "athlete": "H. Silva",
    "kids": true,
    "alone": false,
@@ -26184,9 +26184,9 @@
   {
    "year": 2023,
    "place": 3,
-   "event": "Pan-Americano CBJJE",
+   "event": "Sul-Americano GI e NoGi CBJJE",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Mirim / Cinza/Amarela / Meio-Pesado",
+   "cat": "Masculino / Mirim / Cinza/Amarela / Médio",
    "athlete": "H. Silva",
    "kids": true,
    "alone": false,
@@ -27031,9 +27031,9 @@
   {
    "year": 2022,
    "place": 1,
-   "event": "São Paulo Open",
+   "event": "Pan-Americano Jiu-Jitsu Esportivo",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 4 / Preta / Super-Pesado",
+   "cat": "Masculino / Master 4 / Preta / Pesado",
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": false,
@@ -27042,9 +27042,20 @@
   {
    "year": 2022,
    "place": 1,
-   "event": "Pan-Americano Jiu-Jitsu Esportivo",
+   "event": "BJJ Paulista GI e No GI",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 4 / Preta / Pesado",
+   "cat": "Masculino / Master 4 / Preta / Médio",
+   "athlete": "Marcelo Goncalves da Silva",
+   "kids": false,
+   "alone": false,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/628/1"
+  },
+  {
+   "year": 2022,
+   "place": 1,
+   "event": "São Paulo Open",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Master 4 / Preta / Super-Pesado",
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": false,
@@ -27070,17 +27081,6 @@
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": true,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/628/1"
-  },
-  {
-   "year": 2022,
-   "place": 1,
-   "event": "BJJ Paulista GI e No GI",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 4 / Preta / Médio",
-   "athlete": "Marcelo Goncalves da Silva",
-   "kids": false,
-   "alone": false,
    "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/628/1"
   },
   {
@@ -27449,9 +27449,9 @@
   {
    "year": 2022,
    "place": 3,
-   "event": "Mundial de Jiu-Jitsu Esportivo",
+   "event": "Final Estadual FESP",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 4 / Preta / Médio",
+   "cat": "Masculino / Master 3+4 Abs / Preta / Absoluto",
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": false,
@@ -27460,9 +27460,9 @@
   {
    "year": 2022,
    "place": 3,
-   "event": "Final Estadual FESP",
+   "event": "Mundial de Jiu-Jitsu Esportivo",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 3+4 Abs / Preta / Absoluto",
+   "cat": "Masculino / Master 4 / Preta / Médio",
    "athlete": "Marcelo Goncalves da Silva",
    "kids": false,
    "alone": false,
@@ -27537,9 +27537,9 @@
   {
    "year": 2022,
    "place": 3,
-   "event": "São Paulo Open",
+   "event": "BJJ Internacional - CBJJE",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 1 / Preta / Pesadíssimo",
+   "cat": "Masculino / Master 3 / Preta / Pesadíssimo",
    "athlete": "Stefan Chinem",
    "kids": false,
    "alone": false,
@@ -27548,9 +27548,9 @@
   {
    "year": 2022,
    "place": 3,
-   "event": "BJJ Internacional - CBJJE",
+   "event": "São Paulo Open",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Master 3 / Preta / Pesadíssimo",
+   "cat": "Masculino / Master 1 / Preta / Pesadíssimo",
    "athlete": "Stefan Chinem",
    "kids": false,
    "alone": false,
@@ -27614,17 +27614,6 @@
   {
    "year": 2021,
    "place": 1,
-   "event": "BJJ Região Campinas GI",
-   "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Infanto-juvenil a / Laranja+verde / Pesado",
-   "athlete": "E. Sangali",
-   "kids": true,
-   "alone": true,
-   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/518/1"
-  },
-  {
-   "year": 2021,
-   "place": 1,
    "event": "Mundial NoGi Natural Submission Fight",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Infanto-Juvenil a NoGi / Laranja+verde / Pesado",
@@ -27639,6 +27628,17 @@
    "event": "Campeonato Brasileiro de Jiu-Jitsu Esportivo",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Infanto-Juvenil a / Laranja+verde / Super-Pesado",
+   "athlete": "E. Sangali",
+   "kids": true,
+   "alone": true,
+   "url": "https://soucompetidor.com.br/pt-br/ranking/ranking-idade/518/1"
+  },
+  {
+   "year": 2021,
+   "place": 1,
+   "event": "BJJ Região Campinas GI",
+   "circuit": "CBJJE / FESP",
+   "cat": "Masculino / Infanto-juvenil a / Laranja+verde / Pesado",
    "athlete": "E. Sangali",
    "kids": true,
    "alone": true,
@@ -28043,7 +28043,7 @@
   {
    "year": 2021,
    "place": 3,
-   "event": "Sul-Americano GI e NoGi CBJJE",
+   "event": "BJJ Internacional",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Adulto NoGi / Roxa / Leve",
    "athlete": "Fernando Freire Rangel dos Anjos",
@@ -28054,7 +28054,7 @@
   {
    "year": 2021,
    "place": 3,
-   "event": "BJJ Internacional",
+   "event": "Sul-Americano GI e NoGi CBJJE",
    "circuit": "CBJJE / FESP",
    "cat": "Masculino / Adulto NoGi / Roxa / Leve",
    "athlete": "Fernando Freire Rangel dos Anjos",
@@ -28219,9 +28219,9 @@
   {
    "year": 2020,
    "place": 1,
-   "event": "BJJ Paulista GI e No GI",
+   "event": "Final Estadual São Paulo - FESP Jiu-Jitsu",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Infanto-Juvenil a / Laranja+verde / Meio-Pesado",
+   "cat": "Masculino / Infanto-Juvenil a / Laranja+verde / Super-Pesado",
    "athlete": "E. Sangali",
    "kids": true,
    "alone": false,
@@ -28230,9 +28230,9 @@
   {
    "year": 2020,
    "place": 1,
-   "event": "Final Estadual São Paulo - FESP Jiu-Jitsu",
+   "event": "BJJ Paulista GI e No GI",
    "circuit": "CBJJE / FESP",
-   "cat": "Masculino / Infanto-Juvenil a / Laranja+verde / Super-Pesado",
+   "cat": "Masculino / Infanto-Juvenil a / Laranja+verde / Meio-Pesado",
    "athlete": "E. Sangali",
    "kids": true,
    "alone": false,
