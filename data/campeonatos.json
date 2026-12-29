@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-28T20:38:36+00:00",
+ "updated": "2026-12-29T17:45:42+00:00",
  "events": [
-  {
-   "name": "RIO SUMMER NATIONAL OPEN 2027",
-   "first_day": "2026-01-31",
-   "last_day": "2027-01-30",
-   "city": "",
-   "state": "",
-   "org": "FJJD-RIO",
-   "cbjje": false,
-   "open": true,
-   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/Drodndv5NmAyBmVBNeS23Y1d48A/Eo8OPA../RIO+SUMMER+SITE+INSCRI%C3%87%C3%83O+1208+X+690.jpg.jpeg",
-   "url": "https://www.meucombate.com.br/fjjd-rio/evento/491/informacoes/"
-  },
   {
    "name": "MARICÁ SUMMER NATIONAL OPEN",
    "first_day": "2027-01-23",
@@ -36,6 +24,18 @@
    "open": true,
    "banner": "https://api.meucombate.com.br/vault/kFusmTbI/BdJBQoQCUSwY0OSd-7WrYMH2PEw/SY9j_A../44d03a17-9994-4ebb-abfd-8c95488ba653.jpeg",
    "url": "https://www.meucombate.com.br/cbjje/evento/471/informacoes/"
+  },
+  {
+   "name": "RIO SUMMER NATIONAL OPEN 2027",
+   "first_day": "2027-01-30",
+   "last_day": "2027-01-31",
+   "city": "",
+   "state": "",
+   "org": "FJJD-RIO",
+   "cbjje": false,
+   "open": true,
+   "banner": "https://api.meucombate.com.br/vault/kFusmTbI/Drodndv5NmAyBmVBNeS23Y1d48A/Eo8OPA../RIO+SUMMER+SITE+INSCRI%C3%87%C3%83O+1208+X+690.jpg.jpeg",
+   "url": "https://www.meucombate.com.br/fjjd-rio/evento/491/informacoes/"
   },
   {
    "name": "TAÇA SÃO PAULO CBJJE",
